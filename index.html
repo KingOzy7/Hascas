@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="description" content=""/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>My World Health football v1 </title>
+        <link rel="stylesheet" href="styles.css" type="text/css"/>
+        
+        
+    </head>
+        
+    <body id = "body">
+     <!--   <div style = "width:30px; height:30px; background-color:red;"></div>-->
+   
+    
+        <img src = "ball.png" id = "ball"/>
+           <form id = "option">
+               <label  for="items">Select your team</label>
+               <select id="items">
+  <option value="red">Red(Messi' s team)</option>
+  <option value="blue">Blue ( Ronaldo's team)</option>
+  
+  </select>
+               <button type = "button" class = "chsBtn" onclick = "chooseTeam()">Ok</button>
+           </form>
+               
+           
+               <p id = "tracker">‎📍</p>
+        <div id = "controls" >
+          <!--     <div class = "movers" >
+                   ‎<div><span onclick = "movePlayer(controlled,'LT');">↖️</span><span onclick = "movePlayer(controlled,'T');">⬆️</span><span onclick = "movePlayer(controlled,'RT');">↗️</span></div>
+                 <div>  ‎<span onclick = "movePlayer(controlled,'L');">⬅️</span><span>🆗</span><span onclick = "movePlayer(controlled,'R');">➡️</span></div>
+               <div>  ‎<span onclick = "movePlayer(controlled,'LD');">↙️</span><span onclick = "movePlayer(controlled,'D');">⬇</span><span onclick = "movePlayer(controlled,'RD');">️↘️</span></div>
+‎
+               </div> -->
+                   
+               <div id = "round-mover" >
+                   <p id = "round-object">.</p>
+               </div>
+                   
+               
+           </div>
+               
+                   <button class = "otherControlsBtn shoot" onclick = "shootBall(controlled,controlled.direction,controlled.position)">Shoot</button>
+                    <button class = "otherControlsBtn pass" onclick = "passBall(controlled,controlled.direction,controlled.position)">Pass</button>
+                     <button class = "otherControlsBtn lift" onclick = "switchPlayer()">switch</button>
+               
+    
+       <script src = "logic.js"></script>
+    </body>
+ </html>
